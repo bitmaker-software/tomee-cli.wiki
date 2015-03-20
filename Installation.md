@@ -12,4 +12,4 @@ Follow the steps below to install TomEE-CLI:
 
     $ git clone https://github.com/bitmaker-software/tomee-cli.git
 
-The last step creates the directory tomee-cli in the current location. That's all you need to do to start using TomEE-CLI. Visit the page []() to learn how to use it and all functionalities available for you.
+The last step creates the directory tomee-cli in the current location. That's all you need to do to start using TomEE-CLI. Visit the [Usage](https://github.com/bitmaker-software/tomee-cli/wiki/Usage) page to learn how to use it and all functionalities available for you.
